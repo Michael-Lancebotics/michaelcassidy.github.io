@@ -73,6 +73,22 @@
     margin-top: 0;
     color: #1565c0;
 }
+.arm-pose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 820px;
+    margin: 1.25rem auto 0;
+}
+.arm-pose-grid img {
+    width: 100%;
+    height: 400px;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+    background: #f7f7f7;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
 body {
     font-family: 'Roboto', Arial, sans-serif;
     margin: 0;
@@ -181,5 +197,12 @@ h2 {
     }
     .skills-list {
         grid-template-columns: 1fr;
+    }
+    .arm-pose-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .arm-pose-grid img {
+        height: 180px;
     }
 }

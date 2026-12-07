@@ -45,8 +45,16 @@
             <h2>Projects</h2>
             <div class="project" style="margin-bottom: 48px;">
                 <h3>(WIP) 6-Axis arm with all the motors in the shoulder joint. <span style="font-weight:normal; color:#666; font-size:0.9em;">(2026)</span></h3>
-                <p> This project is currently a work in progress, I have completed the mechanical design of 4 our of the 6 axes</a>.</p>
-                <img src="resources/Arm.png" alt="Stringray Drone" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px;">
+                <p> This project is currently a work in progress, I have completed the first version of the mechanical design of all 6 axes. Below is the arm in four different positions, showcasing it's range of motion. I have also included a section view of the CAD to showcase some of the complex geometry needed in the elbow joint to transmit power from the shoulder to the wrist.</p>
+                <div class="arm-pose-grid" style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; max-width:820px; margin:1.25rem auto 1.5rem;">
+                    <img src="resources/ArmPose1.jpg" alt="Arm pose 1" style="width:100%; height:400px; display:block; object-fit:cover; border-radius:8px; background:#f7f7f7; box-shadow:0 2px 10px rgba(0, 0, 0, 0.08);">
+                    <img src="resources/ArmPose2.jpg" alt="Arm pose 2" style="width:100%; height:400px; display:block; object-fit:cover; border-radius:8px; background:#f7f7f7; box-shadow:0 2px 10px rgba(0, 0, 0, 0.08);">
+                    <img src="resources/ArmPose3.jpg" alt="Arm pose 3" style="width:100%; height:400px; display:block; object-fit:cover; border-radius:8px; background:#f7f7f7; box-shadow:0 2px 10px rgba(0, 0, 0, 0.08);">
+                    <img src="resources/ArmPose4.jpg" alt="Arm pose 4" style="width:100%; height:400px; display:block; object-fit:cover; border-radius:8px; background:#f7f7f7; box-shadow:0 2px 10px rgba(0, 0, 0, 0.08);">
+                </div>
+                <img src="resources/ArmSectionView.PNG" alt="Arm Section View" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px;">
+                <p> The remaining work for first phase of this project is to solve an issue with the worm gear on the second axis skipping in certain configurations and velocities and reinforcing the first axis to reduce wobbling in the arm. After that, motors and reducers need to be added to the shoulder joint.</p>
+                <p> Phase 2 of this project will focus on creating high performance control algorithms that take advantage of the diffrential mechanisms used.</p>
             </div>
             <div class="project" style="margin-bottom: 48px;">
                 <h3>Fixed-Wing Aircraft Design<span style="font-weight:normal; color:#666; font-size:0.9em;">(2025-2026)</span></h3>
@@ -66,11 +74,6 @@
                     </div>
                  </div>
             </div>
-            <!-- <div class="project" style="margin-bottom: 48px;">
-                <h3>Fixed-Motor 6-Axis Arm <span style="font-weight:normal; color:#666; font-size:0.9em;">(2026)</span></h3>
-                    <p>Currently working on the design of a 6-axis robotic arm. The arm has all of its motor fixed to the base so they do not move. This allows for easier wire management and relies on gearbox design to transmit the power through all the joints. The greabox is designed using a concentric shaft design to allow the power to be rotated with the arm. Additionally, the arm features cycloidal gear reductions for high torque in a small space. The CAD work was done in OnShape and is fully parametric for easy tolerancing, editing and scaling.</p>
-                    <img src="resources/Arm.png" alt="Fixed-Motor 6-Axis Arm" style="width:100%; max-width:600px; display:block; margin:auto; border-radius:8px;">
-            </div> -->
             <div class="project" style="margin-bottom: 48px;">
                 <h3>Stringray Reconstruction Project <span style="font-weight:normal; color:#666; font-size:0.9em;">(2025)</span></h3>
                 <p>Manufactured a Stringray drone using carbon fibre layups and custom 3D-printed molds.</p>
